@@ -1,0 +1,8 @@
+{
+  "name": "Aurelia & Co. — Luxury Imitation Jewellery",
+  "description": "Online luxury imitation jewellery store for women and men featuring Kundan, bridal, traditional, Western, and contemporary designs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
